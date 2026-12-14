@@ -1,0 +1,146 @@
+{
+ "turnier": "PDC Darts-WM 2026/27",
+ "updatedAt": "2026-12-14T01:31:50+01:00",
+ "res": [
+  {
+   "r": 0,
+   "a": "Maik Kuivenhoven",
+   "b": "Adam Sevada",
+   "sa": 2,
+   "sb": 3
+  },
+  {
+   "r": 0,
+   "a": "Andrew Gilding",
+   "b": "Lok Yin Lee",
+   "sa": 3,
+   "sb": 0
+  },
+  {
+   "r": 0,
+   "a": "James Wade",
+   "b": "Beau Greaves",
+   "sa": 0,
+   "sb": 3
+  },
+  {
+   "r": 0,
+   "a": "Callan Rydz",
+   "b": "Kaya Baysal",
+   "sa": 3,
+   "sb": 0
+  },
+  {
+   "r": 0,
+   "a": "Cameron Menzies",
+   "b": "Jack Drayton",
+   "sa": 0,
+   "sb": 3
+  },
+  {
+   "r": 0,
+   "a": "Connor Scutt",
+   "b": "Carl Wilson",
+   "sa": 3,
+   "sb": 1
+  },
+  {
+   "r": 0,
+   "a": "Chris Dobey",
+   "b": "Cor Dekker",
+   "sa": 2,
+   "sb": 3
+  },
+  {
+   "r": 0,
+   "a": "Luke Littler",
+   "b": "Christian Kist",
+   "sa": 3,
+   "sb": 0
+  },
+  {
+   "r": 0,
+   "a": "Jeffrey de Graaf",
+   "b": "David Fidler",
+   "sa": 3,
+   "sb": 0
+  },
+  {
+   "r": 0,
+   "a": "Gian van Veen",
+   "b": "Fred Krueger",
+   "sa": 3,
+   "sb": 0
+  },
+  {
+   "r": 0,
+   "a": "Gabriel Clemens",
+   "b": "Mal Cuming",
+   "sa": 3,
+   "sb": 2
+  },
+  {
+   "r": 0,
+   "a": "Gary Anderson",
+   "b": "Jurjen van der Velde",
+   "sa": 3,
+   "sb": 0
+  },
+  {
+   "r": 0,
+   "a": "Niels Zonneveld",
+   "b": "Gary Mawson",
+   "sa": 3,
+   "sb": 0
+  },
+  {
+   "r": 0,
+   "a": "Max Hopp",
+   "b": "Greg Ritchie",
+   "sa": 3,
+   "sb": 2
+  },
+  {
+   "r": 0,
+   "a": "Ian White",
+   "b": "Kam Weng Cheng",
+   "sa": 3,
+   "sb": 0
+  },
+  {
+   "r": 0,
+   "a": "Wessel Nijman",
+   "b": "Jamai van den Herik",
+   "sa": 3,
+   "sb": 2
+  },
+  {
+   "r": 0,
+   "a": "Scott Williams",
+   "b": "Jeffrey de Zwaan",
+   "sa": 3,
+   "sb": 0
+  },
+  {
+   "r": 0,
+   "a": "Joe Cullen",
+   "b": "Tommy Morris",
+   "sa": 3,
+   "sb": 1
+  },
+  {
+   "r": 0,
+   "a": "Lukas Wenig",
+   "b": "Vicky Pruim",
+   "sa": 3,
+   "sb": 0
+  },
+  {
+   "r": 0,
+   "a": "Madars Razma",
+   "b": "Paolo Nebrida",
+   "sa": 1,
+   "sb": 3
+  }
+ ]
+}
