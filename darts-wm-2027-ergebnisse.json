@@ -1,6 +1,6 @@
 {
  "turnier": "PDC Darts-WM 2026/27",
- "updatedAt": "2026-12-14T01:31:50+01:00",
+ "updatedAt": "2026-12-15T06:13:14+01:00",
  "res": [
   {
    "r": 0,
@@ -22,6 +22,13 @@
    "b": "Beau Greaves",
    "sa": 0,
    "sb": 3
+  },
+  {
+   "r": 0,
+   "a": "Michael Smith",
+   "b": "Brody Klinge",
+   "sa": 3,
+   "sb": 0
   },
   {
    "r": 0,
@@ -67,6 +74,13 @@
   },
   {
    "r": 0,
+   "a": "Rob Cross",
+   "b": "Derek Coulson",
+   "sa": 3,
+   "sb": 0
+  },
+  {
+   "r": 0,
    "a": "Gian van Veen",
    "b": "Fred Krueger",
    "sa": 3,
@@ -99,6 +113,13 @@
    "b": "Greg Ritchie",
    "sa": 3,
    "sb": 2
+  },
+  {
+   "r": 0,
+   "a": "Kim Huybrechts",
+   "b": "Haruki Muramatsu",
+   "sa": 0,
+   "sb": 3
   },
   {
    "r": 0,
@@ -141,6 +162,13 @@
    "b": "Paolo Nebrida",
    "sa": 1,
    "sb": 3
+  },
+  {
+   "r": 0,
+   "a": "Ross Smith",
+   "b": "Rusty-Jake Rodriguez",
+   "sa": 3,
+   "sb": 1
   }
  ]
 }
