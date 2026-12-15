@@ -1,174 +1,222 @@
 {
  "turnier": "PDC Darts-WM 2026/27",
- "updatedAt": "2026-12-15T06:13:14+01:00",
+ "updatedAt": "2026-12-15T15:22:30+01:00",
  "res": [
   {
    "r": 0,
    "a": "Maik Kuivenhoven",
    "b": "Adam Sevada",
    "sa": 2,
-   "sb": 3
+   "sb": 3,
+   "aa": 83.49,
+   "ab": 87.51
   },
   {
    "r": 0,
    "a": "Andrew Gilding",
    "b": "Lok Yin Lee",
    "sa": 3,
-   "sb": 0
+   "sb": 0,
+   "aa": 96.58,
+   "ab": 84.91
   },
   {
    "r": 0,
    "a": "James Wade",
    "b": "Beau Greaves",
    "sa": 0,
-   "sb": 3
+   "sb": 3,
+   "aa": 83.34,
+   "ab": 94.81
   },
   {
    "r": 0,
    "a": "Michael Smith",
    "b": "Brody Klinge",
    "sa": 3,
-   "sb": 0
+   "sb": 0,
+   "aa": 105.98,
+   "ab": 89.3
   },
   {
    "r": 0,
    "a": "Callan Rydz",
    "b": "Kaya Baysal",
    "sa": 3,
-   "sb": 0
+   "sb": 0,
+   "aa": 93.24,
+   "ab": 92.91
   },
   {
    "r": 0,
    "a": "Cameron Menzies",
    "b": "Jack Drayton",
    "sa": 0,
-   "sb": 3
+   "sb": 3,
+   "aa": 88.57,
+   "ab": 89.84
   },
   {
    "r": 0,
    "a": "Connor Scutt",
    "b": "Carl Wilson",
    "sa": 3,
-   "sb": 1
+   "sb": 1,
+   "aa": 100.1,
+   "ab": 80.76
   },
   {
    "r": 0,
    "a": "Chris Dobey",
    "b": "Cor Dekker",
    "sa": 2,
-   "sb": 3
+   "sb": 3,
+   "aa": 93.78,
+   "ab": 89.63
   },
   {
    "r": 0,
    "a": "Luke Littler",
    "b": "Christian Kist",
    "sa": 3,
-   "sb": 0
+   "sb": 0,
+   "aa": 102.1,
+   "ab": 91.75
   },
   {
    "r": 0,
    "a": "Jeffrey de Graaf",
    "b": "David Fidler",
    "sa": 3,
-   "sb": 0
+   "sb": 0,
+   "aa": 94.98,
+   "ab": 86.31
   },
   {
    "r": 0,
    "a": "Rob Cross",
    "b": "Derek Coulson",
    "sa": 3,
-   "sb": 0
+   "sb": 0,
+   "aa": 97.11,
+   "ab": 89.81
   },
   {
    "r": 0,
    "a": "Gian van Veen",
    "b": "Fred Krueger",
    "sa": 3,
-   "sb": 0
+   "sb": 0,
+   "aa": 100.95,
+   "ab": 78.02
   },
   {
    "r": 0,
    "a": "Gabriel Clemens",
    "b": "Mal Cuming",
    "sa": 3,
-   "sb": 2
+   "sb": 2,
+   "aa": 89.86,
+   "ab": 92.18
   },
   {
    "r": 0,
    "a": "Gary Anderson",
    "b": "Jurjen van der Velde",
    "sa": 3,
-   "sb": 0
+   "sb": 0,
+   "aa": 93.94,
+   "ab": 77.89
   },
   {
    "r": 0,
    "a": "Niels Zonneveld",
    "b": "Gary Mawson",
    "sa": 3,
-   "sb": 0
+   "sb": 0,
+   "aa": 97.73,
+   "ab": 86.42
   },
   {
    "r": 0,
    "a": "Max Hopp",
    "b": "Greg Ritchie",
    "sa": 3,
-   "sb": 2
+   "sb": 2,
+   "aa": 97.73,
+   "ab": 93.94
   },
   {
    "r": 0,
    "a": "Kim Huybrechts",
    "b": "Haruki Muramatsu",
    "sa": 0,
-   "sb": 3
+   "sb": 3,
+   "aa": 86.93,
+   "ab": 91.49
   },
   {
    "r": 0,
    "a": "Ian White",
    "b": "Kam Weng Cheng",
    "sa": 3,
-   "sb": 0
+   "sb": 0,
+   "aa": 96.39,
+   "ab": 85.97
   },
   {
    "r": 0,
    "a": "Wessel Nijman",
    "b": "Jamai van den Herik",
    "sa": 3,
-   "sb": 2
+   "sb": 2,
+   "aa": 95.24,
+   "ab": 93.87
   },
   {
    "r": 0,
    "a": "Scott Williams",
    "b": "Jeffrey de Zwaan",
    "sa": 3,
-   "sb": 0
+   "sb": 0,
+   "aa": 93.59,
+   "ab": 85.27
   },
   {
    "r": 0,
    "a": "Joe Cullen",
    "b": "Tommy Morris",
    "sa": 3,
-   "sb": 1
+   "sb": 1,
+   "aa": 96.96,
+   "ab": 91.54
   },
   {
    "r": 0,
    "a": "Lukas Wenig",
    "b": "Vicky Pruim",
    "sa": 3,
-   "sb": 0
+   "sb": 0,
+   "aa": 82.42,
+   "ab": 75.31
   },
   {
    "r": 0,
    "a": "Madars Razma",
    "b": "Paolo Nebrida",
    "sa": 1,
-   "sb": 3
+   "sb": 3,
+   "aa": 85.23,
+   "ab": 87.22
   },
   {
    "r": 0,
    "a": "Ross Smith",
    "b": "Rusty-Jake Rodriguez",
    "sa": 3,
-   "sb": 1
+   "sb": 1,
+   "aa": 99.47,
+   "ab": 90.57
   }
  ]
 }
