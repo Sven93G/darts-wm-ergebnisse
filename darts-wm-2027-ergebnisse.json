@@ -1,7 +1,16 @@
 {
  "turnier": "PDC Darts-WM 2026/27",
- "updatedAt": "2026-12-16T01:39:51+01:00",
+ "updatedAt": "2026-12-17T01:32:49+01:00",
  "res": [
+  {
+   "r": 0,
+   "a": "Adam Gawlas",
+   "b": "Josh Rock",
+   "sa": 3,
+   "sb": 1,
+   "aa": 89.9,
+   "ab": 86.97
+  },
   {
    "r": 0,
    "a": "Maik Kuivenhoven",
@@ -16,7 +25,9 @@
    "a": "Alan Soutar",
    "b": "Alexander Merkx",
    "sa": 3,
-   "sb": 0
+   "sb": 0,
+   "aa": 96.69,
+   "ab": 89.03
   },
   {
    "r": 0,
@@ -126,6 +137,15 @@
   },
   {
    "r": 0,
+   "a": "Christian Perez",
+   "b": "Sebastian Bialecki",
+   "sa": 3,
+   "sb": 1,
+   "aa": 93.1,
+   "ab": 89.7
+  },
+  {
+   "r": 0,
    "a": "Justin Hood",
    "b": "Daniel Larsson",
    "sa": 3,
@@ -135,12 +155,39 @@
   },
   {
    "r": 0,
+   "a": "Rob Owen",
+   "b": "David Cameron",
+   "sa": 3,
+   "sb": 0,
+   "aa": 104.01,
+   "ab": 92.53
+  },
+  {
+   "r": 0,
    "a": "Jeffrey de Graaf",
    "b": "David Fidler",
    "sa": 3,
    "sb": 0,
    "aa": 94.98,
    "ab": 86.31
+  },
+  {
+   "r": 0,
+   "a": "Karel Sedlacek",
+   "b": "David Munyua",
+   "sa": 3,
+   "sb": 0,
+   "aa": 80.93,
+   "ab": 76.27
+  },
+  {
+   "r": 0,
+   "a": "Kevin Doets",
+   "b": "Dawid Herberg",
+   "sa": 3,
+   "sb": 0,
+   "aa": 84.45,
+   "ab": 74.1
   },
   {
    "r": 0,
@@ -186,6 +233,15 @@
    "sb": 0,
    "aa": 97.73,
    "ab": 86.42
+  },
+  {
+   "r": 0,
+   "a": "Raymond van Barneveld",
+   "b": "Gemma Hayter",
+   "sa": 3,
+   "sb": 1,
+   "aa": 84.73,
+   "ab": 72.82
   },
   {
    "r": 0,
@@ -261,12 +317,30 @@
   },
   {
    "r": 0,
+   "a": "Luke Humphries",
+   "b": "Owen Bates",
+   "sa": 3,
+   "sb": 0,
+   "aa": 96.76,
+   "ab": 91.84
+  },
+  {
+   "r": 0,
    "a": "Madars Razma",
    "b": "Paolo Nebrida",
    "sa": 1,
    "sb": 3,
    "aa": 85.23,
    "ab": 87.22
+  },
+  {
+   "r": 0,
+   "a": "Niko Springer",
+   "b": "Tom Bissell",
+   "sa": 3,
+   "sb": 2,
+   "aa": 91.25,
+   "ab": 84.55
   },
   {
    "r": 0,
