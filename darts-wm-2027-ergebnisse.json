@@ -1,6 +1,6 @@
 {
  "turnier": "PDC Darts-WM 2026/27",
- "updatedAt": "2026-12-18T09:01:18+01:00",
+ "updatedAt": "2026-12-19T02:50:00+01:00",
  "res": [
   {
    "r": 0,
@@ -117,6 +117,15 @@
   },
   {
    "r": 0,
+   "a": "Brendan Dolan",
+   "b": "Ryuta Arihara",
+   "sa": 2,
+   "sb": 3,
+   "d": "2026-12-18",
+   "hb": 147
+  },
+  {
+   "r": 0,
    "a": "Michael Smith",
    "b": "Brody Klinge",
    "sa": 3,
@@ -138,6 +147,14 @@
    "aa": 93.24,
    "ab": 92.91,
    "ha": 132
+  },
+  {
+   "r": 0,
+   "a": "Mickey Mansell",
+   "b": "Cam Crabtree",
+   "sa": 0,
+   "sb": 3,
+   "d": "2026-12-18"
   },
   {
    "r": 0,
@@ -323,6 +340,14 @@
   },
   {
    "r": 0,
+   "a": "Keane Barry",
+   "b": "Fallon Sherrock",
+   "sa": 3,
+   "sb": 1,
+   "d": "2026-12-18"
+  },
+  {
+   "r": 0,
    "a": "Gian van Veen",
    "b": "Fred Krueger",
    "sa": 3,
@@ -420,6 +445,16 @@
   },
   {
    "r": 0,
+   "a": "Peter Wright",
+   "b": "Henry Coates",
+   "sa": 1,
+   "sb": 3,
+   "d": "2026-12-18",
+   "tb": 4,
+   "hb": 160
+  },
+  {
+   "r": 0,
    "a": "Ian White",
    "b": "Kam Weng Cheng",
    "sa": 3,
@@ -495,6 +530,36 @@
   },
   {
    "r": 0,
+   "a": "Michael van Gerwen",
+   "b": "Jose Marques",
+   "sa": 3,
+   "sb": 0,
+   "d": "2026-12-18",
+   "aa": 96.19,
+   "ab": 93.96,
+   "ha": 160
+  },
+  {
+   "r": 0,
+   "a": "Ryan Joyce",
+   "b": "Leon Weber",
+   "sa": 3,
+   "sb": 2,
+   "d": "2026-12-18",
+   "aa": 89.49,
+   "ta": 2,
+   "ha": 147
+  },
+  {
+   "r": 0,
+   "a": "William O'Connor",
+   "b": "Lihao Wen",
+   "sa": 3,
+   "sb": 0,
+   "d": "2026-12-18"
+  },
+  {
+   "r": 0,
    "a": "Lukas Wenig",
    "b": "Vicky Pruim",
    "sa": 3,
@@ -532,6 +597,14 @@
    "ab": 87.22,
    "ca": 29,
    "cb": 43
+  },
+  {
+   "r": 0,
+   "a": "Martin Schindler",
+   "b": "Mario Vandenbogaerde",
+   "sa": 3,
+   "sb": 1,
+   "d": "2026-12-18"
   },
   {
    "r": 0,
@@ -593,5 +666,57 @@
    "hb": 130
   }
  ],
- "plan": []
+ "plan": [
+  {
+   "d": "2026-12-20",
+   "s": [
+    {
+     "m": [
+      [
+       "Cor Dekker",
+       "Ian White"
+      ],
+      [
+       "Andrew Gilding",
+       "Haruki Muramatsu"
+      ],
+      [
+       "Jack Drayton",
+       "Jeffrey de Graaf"
+      ],
+      [
+       "Joe Cullen",
+       "Scott Williams"
+      ]
+     ],
+     "n": 4,
+     "r": 1,
+     "t": "13:30"
+    },
+    {
+     "m": [
+      [
+       "Kevin Doets",
+       "Connor Scutt"
+      ],
+      [
+       "Beau Greaves",
+       "Gabriel Clemens"
+      ],
+      [
+       "Luke Littler",
+       "Adam Sevada"
+      ],
+      [
+       "Jermaine Wattimena",
+       "Ricky Evans"
+      ]
+     ],
+     "n": 4,
+     "r": 1,
+     "t": "20:00"
+    }
+   ]
+  }
+ ]
 }
