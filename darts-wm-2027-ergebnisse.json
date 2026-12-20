@@ -1,6 +1,6 @@
 {
  "turnier": "PDC Darts-WM 2026/27",
- "updatedAt": "2026-12-19T02:50:00+01:00",
+ "updatedAt": "2026-12-20T02:50:00+01:00",
  "res": [
   {
    "r": 0,
@@ -106,6 +106,17 @@
   },
   {
    "r": 0,
+   "a": "Luke Woodhouse",
+   "b": "Ben Robb",
+   "sa": 3,
+   "sb": 1,
+   "d": "2026-12-19",
+   "aa": 97.54,
+   "ab": 85.96,
+   "ta": 7
+  },
+  {
+   "r": 0,
    "a": "Bradley Brooks",
    "b": "Paul Krohne",
    "sa": 3,
@@ -114,6 +125,22 @@
    "aa": 82.68,
    "ab": 83.13,
    "hb": 167
+  },
+  {
+   "r": 0,
+   "a": "Danny Noppert",
+   "b": "Brayden Hall",
+   "sa": 3,
+   "sb": 2,
+   "d": "2026-12-19",
+   "aa": 92.6,
+   "ab": 83.63,
+   "ta": 5,
+   "tb": 1,
+   "ca": 42,
+   "cb": 29,
+   "ha": 132,
+   "hb": 106
   },
   {
    "r": 0,
@@ -154,7 +181,8 @@
    "b": "Cam Crabtree",
    "sa": 0,
    "sb": 3,
-   "d": "2026-12-18"
+   "d": "2026-12-18",
+   "cb": 50
   },
   {
    "r": 0,
@@ -233,6 +261,14 @@
   },
   {
    "r": 0,
+   "a": "Ricardo Pietreczko",
+   "b": "Daniel Klose",
+   "sa": 3,
+   "sb": 0,
+   "d": "2026-12-19"
+  },
+  {
+   "r": 0,
    "a": "Justin Hood",
    "b": "Daniel Larsson",
    "sa": 3,
@@ -264,6 +300,15 @@
    "ab": 86.1,
    "ta": 0,
    "ha": 170
+  },
+  {
+   "r": 0,
+   "a": "Dave Chisnall",
+   "b": "Lisa Ashton",
+   "sa": 3,
+   "sb": 0,
+   "d": "2026-12-19",
+   "aa": 88.32
   },
   {
    "r": 0,
@@ -450,6 +495,7 @@
    "sa": 1,
    "sb": 3,
    "d": "2026-12-18",
+   "ab": 99.17,
    "tb": 4,
    "hb": 160
   },
@@ -501,6 +547,38 @@
   },
   {
    "r": 0,
+   "a": "Krzysztof Ratajski",
+   "b": "Jim Long",
+   "sa": 3,
+   "sb": 0,
+   "d": "2026-12-19",
+   "aa": 97.48,
+   "ab": 88.33,
+   "ta": 1,
+   "tb": 1,
+   "ca": 37,
+   "cb": 50,
+   "ha": 94,
+   "hb": 74
+  },
+  {
+   "r": 0,
+   "a": "Nathan Aspinall",
+   "b": "Jimmy van Schie",
+   "sa": 3,
+   "sb": 1,
+   "d": "2026-12-19",
+   "aa": 104.56,
+   "ab": 94.95,
+   "ta": 8,
+   "tb": 2,
+   "ca": 48,
+   "cb": 47,
+   "ha": 136,
+   "hb": 116
+  },
+  {
+   "r": 0,
    "a": "Joe Cullen",
    "b": "Tommy Morris",
    "sa": 3,
@@ -537,6 +615,7 @@
    "d": "2026-12-18",
    "aa": 96.19,
    "ab": 93.96,
+   "ca": 60,
    "ha": 160
   },
   {
@@ -600,6 +679,14 @@
   },
   {
    "r": 0,
+   "a": "Richard Veenstra",
+   "b": "Man Lok Leung",
+   "sa": 0,
+   "sb": 3,
+   "d": "2026-12-19"
+  },
+  {
+   "r": 0,
    "a": "Martin Schindler",
    "b": "Mario Vandenbogaerde",
    "sa": 3,
@@ -615,6 +702,16 @@
    "d": "2026-12-17",
    "aa": 88.2,
    "ab": 81.74
+  },
+  {
+   "r": 0,
+   "a": "Mike De Decker",
+   "b": "Nitin Kumar",
+   "sa": 2,
+   "sb": 3,
+   "d": "2026-12-19",
+   "aa": 84.54,
+   "ab": 85.88
   },
   {
    "r": 0,
@@ -710,6 +807,57 @@
       [
        "Jermaine Wattimena",
        "Ricky Evans"
+      ]
+     ],
+     "n": 4,
+     "r": 1,
+     "t": "20:00"
+    }
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "s": [
+    {
+     "m": [
+      [
+       "William O'Connor",
+       "Ritchie Edhouse"
+      ],
+      [
+       "Krzysztof Ratajski",
+       "Christian Perez"
+      ],
+      [
+       "Adam Gawlas",
+       "Charlie Manby"
+      ],
+      [
+       "Rob Cross",
+       "Ricardo Pietreczko"
+      ]
+     ],
+     "n": 4,
+     "r": 1,
+     "t": "13:30"
+    },
+    {
+     "m": [
+      [
+       "Martin Schindler",
+       "Karel Sedlacek"
+      ],
+      [
+       "Joe Hunt",
+       "Archie Self"
+      ],
+      [
+       "Luke Humphries",
+       "Bradley Brooks"
+      ],
+      [
+       "Nathan Aspinall",
+       "Callan Rydz"
       ]
      ],
      "n": 4,
